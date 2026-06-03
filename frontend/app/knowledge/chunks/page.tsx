@@ -206,7 +206,7 @@ function ChunksPageContent() {
                         Chunk {chunk.index}
                       </span>
                       <Badge variant="secondary">
-                        {chunk.text.length} chars
+                        {chunk.text.length} charizard
                       </Badge>
                       <div className="py-1">
                         <Button
